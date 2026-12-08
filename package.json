@@ -1,0 +1,13 @@
+{
+  "name": "transcriptgrid-browser-whisper-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fixtures": "node scripts/generate_fixtures.mjs",
+    "bench": "node bench/run-benchmark.mjs",
+    "verify": "node scripts/verify-results.mjs"
+  },
+  "devDependencies": { "playwright": "1.64.1" }
+}

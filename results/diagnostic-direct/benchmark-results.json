@@ -1,0 +1,2621 @@
+{
+  "runId": "045d1799-1226-472a-a8af-6c315f435976",
+  "completedAtUtc": "2026-12-01T08:15:51.053Z",
+  "hardware": {
+    "platform": "darwin",
+    "osRelease": "25.6.0",
+    "arch": "arm64",
+    "logicalCpuCount": 10,
+    "cpu": "Apple M1 Max",
+    "ramBytes": 68719476736,
+    "machineModel": "MacBookPro18,2",
+    "macOSVersion": "26.7.3",
+    "macOSBuild": "25G342"
+  },
+  "runtime": {
+    "browserProduct": "Chrome/158.0.8127.88",
+    "browserRevision": "@0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "v8Version": "15.8.62.31",
+    "protocolVersion": "1.3",
+    "playwright": "1.64.1",
+    "node": "v26.12.0",
+    "proxyConfiguredByHarness": false,
+    "headless": true,
+    "transformers": "4.3.1",
+    "bundleExecutionOptions": [
+      {
+        "dtype": "q8",
+        "device": "wasm"
+      },
+      {
+        "dtype": "q8",
+        "device": "wasm"
+      }
+    ],
+    "backendProbe": {
+      "tiny": {
+        "error": "Session with given id not found."
+      }
+    },
+    "pageEnvironment": {
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false,
+      "secureContext": true,
+      "webGPUApi": true
+    }
+  },
+  "fatalError": null,
+  "appRevision": "7feac09ae8ceb64d143d58f7b29397a880d6d24d",
+  "bundleFileSha256": {
+    "tool.html": "a298f4fe124f533be6adf86d95b60b50c9f75985fb79efe071652d41dca4bc71",
+    "tool.css": "412527eb14bf72e13578e62988ebcfe05011fe20a8b48dfbbc1d48ef1a777662",
+    "tool.js": "f97f01b62e17848aff7e8db4bad3d146c2ca860ad2787d1a08b92f72d36677f9",
+    "tool.json": "05b486775f1b407774642b132fcccb16a3c4a55941c2e3ec6bc061faa9fe0308"
+  },
+  "configuration": {
+    "models": [
+      "tiny"
+    ],
+    "durations": [
+      15
+    ],
+    "timeoutsMs": {
+      "15": 180000,
+      "60": 180000,
+      "300": 360000,
+      "900": 720000
+    },
+    "timeoutScale": 1,
+    "sampleIntervalMs": 1000
+  },
+  "fixtures": [
+    {
+      "file": "speech-15s.wav",
+      "durationSec": 15,
+      "frames": 240000,
+      "bytes": 480044,
+      "sha256": "5cd4567b2a95f018e308ec02b31cc7a304258730621c37cfdfe60e17e660987e"
+    }
+  ],
+  "positiveControl": {
+    "pageHttpBody": true,
+    "workerHttpBody": true,
+    "webSocketFrame": true,
+    "passed": true
+  },
+  "summary": {
+    "tiny": {
+      "coldInitMs": null,
+      "cachedReloadInitMs": null,
+      "coldWeightDownloadBytes": null,
+      "residentTrialCount": 0,
+      "minResidentRtf": null,
+      "maxResidentRtf": null
+    }
+  },
+  "browserWarnings": [
+    {
+      "phase": "tiny-cold-15s",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_TIMED_OUT"
+    },
+    {
+      "phase": "tiny-cached-reload-15s",
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_TIMED_OUT"
+    }
+  ],
+  "trials": [
+    {
+      "id": "tiny-cold-15s",
+      "modelId": "Xenova/whisper-tiny",
+      "cacheState": "cold",
+      "offline": false,
+      "status": "error",
+      "durationSec": 15,
+      "timeoutMs": 180000,
+      "fixtureFile": "speech-15s.wav",
+      "fixtureSha256": "5cd4567b2a95f018e308ec02b31cc7a304258730621c37cfdfe60e17e660987e",
+      "fixtureBytes": 480044,
+      "auditStartUnixMs": 1796112826527,
+      "auditEndUnixMs": 1796112890321,
+      "memory": {
+        "intervalMs": 1000,
+        "samples": [
+          {
+            "label": "baseline",
+            "unixMs": 1796112826450,
+            "JSHeapUsedSize": 2661316,
+            "JSHeapTotalSize": 4014080,
+            "TaskDuration": 0.078596,
+            "ScriptDuration": 0.001463,
+            "Nodes": 549,
+            "browserTreeRssBytes": 1225408512,
+            "renderersRssBytes": 796639232,
+            "rendererCount": 9,
+            "processCount": 13
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112827451,
+            "JSHeapUsedSize": 7447456,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.292335,
+            "ScriptDuration": 0.004308,
+            "Nodes": 571,
+            "browserTreeRssBytes": 1370226688,
+            "renderersRssBytes": 876216320,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112828452,
+            "JSHeapUsedSize": 7449304,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.300183,
+            "ScriptDuration": 0.005998,
+            "Nodes": 572,
+            "browserTreeRssBytes": 1450852352,
+            "renderersRssBytes": 816349184,
+            "rendererCount": 8,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112829453,
+            "JSHeapUsedSize": 7450340,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.308988,
+            "ScriptDuration": 0.00786,
+            "Nodes": 573,
+            "browserTreeRssBytes": 1388232704,
+            "renderersRssBytes": 881721344,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112830455,
+            "JSHeapUsedSize": 7451376,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.316054,
+            "ScriptDuration": 0.009328,
+            "Nodes": 574,
+            "browserTreeRssBytes": 1400127488,
+            "renderersRssBytes": 893976576,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112831456,
+            "JSHeapUsedSize": 7452424,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.327759,
+            "ScriptDuration": 0.011397,
+            "Nodes": 575,
+            "browserTreeRssBytes": 1399980032,
+            "renderersRssBytes": 893911040,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112832457,
+            "JSHeapUsedSize": 7453464,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.3398,
+            "ScriptDuration": 0.014145,
+            "Nodes": 576,
+            "browserTreeRssBytes": 1400471552,
+            "renderersRssBytes": 893779968,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112833458,
+            "JSHeapUsedSize": 7455032,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.348363,
+            "ScriptDuration": 0.016219,
+            "Nodes": 577,
+            "browserTreeRssBytes": 1400520704,
+            "renderersRssBytes": 893829120,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112834459,
+            "JSHeapUsedSize": 7463320,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.354923,
+            "ScriptDuration": 0.017688,
+            "Nodes": 578,
+            "browserTreeRssBytes": 1400668160,
+            "renderersRssBytes": 893976576,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112835460,
+            "JSHeapUsedSize": 7465824,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.360471,
+            "ScriptDuration": 0.018837,
+            "Nodes": 579,
+            "browserTreeRssBytes": 1400733696,
+            "renderersRssBytes": 894042112,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112836461,
+            "JSHeapUsedSize": 7466992,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.3659,
+            "ScriptDuration": 0.019962,
+            "Nodes": 580,
+            "browserTreeRssBytes": 1401241600,
+            "renderersRssBytes": 894287872,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112837462,
+            "JSHeapUsedSize": 7468036,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.374814,
+            "ScriptDuration": 0.021595,
+            "Nodes": 581,
+            "browserTreeRssBytes": 1401438208,
+            "renderersRssBytes": 894500864,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112838463,
+            "JSHeapUsedSize": 7469080,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.382522,
+            "ScriptDuration": 0.023226,
+            "Nodes": 582,
+            "browserTreeRssBytes": 1401569280,
+            "renderersRssBytes": 894615552,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112839464,
+            "JSHeapUsedSize": 7470112,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.39071,
+            "ScriptDuration": 0.024829,
+            "Nodes": 583,
+            "browserTreeRssBytes": 1401765888,
+            "renderersRssBytes": 894828544,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112840466,
+            "JSHeapUsedSize": 7471132,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.397657,
+            "ScriptDuration": 0.02634,
+            "Nodes": 584,
+            "browserTreeRssBytes": 1401815040,
+            "renderersRssBytes": 894877696,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112841467,
+            "JSHeapUsedSize": 7472260,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.404442,
+            "ScriptDuration": 0.027809,
+            "Nodes": 585,
+            "browserTreeRssBytes": 1402011648,
+            "renderersRssBytes": 894926848,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112842468,
+            "JSHeapUsedSize": 7473100,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.412387,
+            "ScriptDuration": 0.029357,
+            "Nodes": 586,
+            "browserTreeRssBytes": 1396654080,
+            "renderersRssBytes": 889602048,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112843469,
+            "JSHeapUsedSize": 7473976,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.420206,
+            "ScriptDuration": 0.030926,
+            "Nodes": 587,
+            "browserTreeRssBytes": 1396588544,
+            "renderersRssBytes": 889651200,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112844470,
+            "JSHeapUsedSize": 7474936,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.426064,
+            "ScriptDuration": 0.032148,
+            "Nodes": 588,
+            "browserTreeRssBytes": 1396588544,
+            "renderersRssBytes": 889700352,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112845470,
+            "JSHeapUsedSize": 7475992,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.433814,
+            "ScriptDuration": 0.033739,
+            "Nodes": 589,
+            "browserTreeRssBytes": 1396637696,
+            "renderersRssBytes": 889765888,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112846473,
+            "JSHeapUsedSize": 7477036,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.44195,
+            "ScriptDuration": 0.035303,
+            "Nodes": 590,
+            "browserTreeRssBytes": 1397063680,
+            "renderersRssBytes": 889782272,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112847474,
+            "JSHeapUsedSize": 7478080,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.454425,
+            "ScriptDuration": 0.038369,
+            "Nodes": 591,
+            "browserTreeRssBytes": 1397194752,
+            "renderersRssBytes": 889880576,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112848474,
+            "JSHeapUsedSize": 7479124,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.461839,
+            "ScriptDuration": 0.039817,
+            "Nodes": 592,
+            "browserTreeRssBytes": 1411825664,
+            "renderersRssBytes": 889913344,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112849475,
+            "JSHeapUsedSize": 7480048,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.474317,
+            "ScriptDuration": 0.042858,
+            "Nodes": 593,
+            "browserTreeRssBytes": 1426505728,
+            "renderersRssBytes": 890011648,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112850476,
+            "JSHeapUsedSize": 7480900,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.486156,
+            "ScriptDuration": 0.044268,
+            "Nodes": 594,
+            "browserTreeRssBytes": 1426571264,
+            "renderersRssBytes": 890028032,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112851477,
+            "JSHeapUsedSize": 7481752,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.501742,
+            "ScriptDuration": 0.046194,
+            "Nodes": 595,
+            "browserTreeRssBytes": 1426620416,
+            "renderersRssBytes": 890077184,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112852478,
+            "JSHeapUsedSize": 7482676,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.511588,
+            "ScriptDuration": 0.047627,
+            "Nodes": 596,
+            "browserTreeRssBytes": 1426702336,
+            "renderersRssBytes": 890159104,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112853479,
+            "JSHeapUsedSize": 7483720,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.527528,
+            "ScriptDuration": 0.049435,
+            "Nodes": 597,
+            "browserTreeRssBytes": 1426751488,
+            "renderersRssBytes": 890208256,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112854480,
+            "JSHeapUsedSize": 7484764,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.53694,
+            "ScriptDuration": 0.051087,
+            "Nodes": 598,
+            "browserTreeRssBytes": 1426767872,
+            "renderersRssBytes": 890257408,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112855480,
+            "JSHeapUsedSize": 7485808,
+            "JSHeapTotalSize": 14565376,
+            "TaskDuration": 0.54889,
+            "ScriptDuration": 0.052938,
+            "Nodes": 599,
+            "browserTreeRssBytes": 1426800640,
+            "renderersRssBytes": 890290176,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112856481,
+            "JSHeapUsedSize": 3227504,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.5691,
+            "ScriptDuration": 0.054916,
+            "Nodes": 502,
+            "browserTreeRssBytes": 1420689408,
+            "renderersRssBytes": 882376704,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112857482,
+            "JSHeapUsedSize": 3221720,
+            "JSHeapTotalSize": 4505600,
+            "TaskDuration": 0.581584,
+            "ScriptDuration": 0.056831,
+            "Nodes": 502,
+            "browserTreeRssBytes": 1419689984,
+            "renderersRssBytes": 881377280,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112858483,
+            "JSHeapUsedSize": 3222608,
+            "JSHeapTotalSize": 4505600,
+            "TaskDuration": 0.59302,
+            "ScriptDuration": 0.058964,
+            "Nodes": 503,
+            "browserTreeRssBytes": 1418788864,
+            "renderersRssBytes": 880476160,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112859484,
+            "JSHeapUsedSize": 3223436,
+            "JSHeapTotalSize": 4505600,
+            "TaskDuration": 0.603584,
+            "ScriptDuration": 0.061095,
+            "Nodes": 504,
+            "browserTreeRssBytes": 1418838016,
+            "renderersRssBytes": 880525312,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112860486,
+            "JSHeapUsedSize": 5093472,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.622453,
+            "ScriptDuration": 0.068575,
+            "Nodes": 505,
+            "browserTreeRssBytes": 1419706368,
+            "renderersRssBytes": 881295360,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112861486,
+            "JSHeapUsedSize": 5094504,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.633611,
+            "ScriptDuration": 0.071198,
+            "Nodes": 506,
+            "browserTreeRssBytes": 1419771904,
+            "renderersRssBytes": 881360896,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112862487,
+            "JSHeapUsedSize": 5095548,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.648363,
+            "ScriptDuration": 0.073646,
+            "Nodes": 507,
+            "browserTreeRssBytes": 1419591680,
+            "renderersRssBytes": 881377280,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112863488,
+            "JSHeapUsedSize": 5096604,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.658703,
+            "ScriptDuration": 0.07509,
+            "Nodes": 508,
+            "browserTreeRssBytes": 1419624448,
+            "renderersRssBytes": 881410048,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112864490,
+            "JSHeapUsedSize": 5097648,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.667606,
+            "ScriptDuration": 0.077001,
+            "Nodes": 509,
+            "browserTreeRssBytes": 1419640832,
+            "renderersRssBytes": 881426432,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112865491,
+            "JSHeapUsedSize": 5098680,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.682511,
+            "ScriptDuration": 0.079317,
+            "Nodes": 510,
+            "browserTreeRssBytes": 1419853824,
+            "renderersRssBytes": 881442816,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112866492,
+            "JSHeapUsedSize": 5099940,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.693705,
+            "ScriptDuration": 0.080891,
+            "Nodes": 511,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 881491968,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112867493,
+            "JSHeapUsedSize": 5100744,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.707882,
+            "ScriptDuration": 0.082778,
+            "Nodes": 512,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 881491968,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112868494,
+            "JSHeapUsedSize": 5101608,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.723087,
+            "ScriptDuration": 0.084988,
+            "Nodes": 513,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 881491968,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112869495,
+            "JSHeapUsedSize": 5102604,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.734712,
+            "ScriptDuration": 0.087156,
+            "Nodes": 514,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 881491968,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112870496,
+            "JSHeapUsedSize": 5103648,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.747183,
+            "ScriptDuration": 0.088502,
+            "Nodes": 515,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 881491968,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112871498,
+            "JSHeapUsedSize": 5104692,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.756659,
+            "ScriptDuration": 0.090315,
+            "Nodes": 516,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 881524736,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112872498,
+            "JSHeapUsedSize": 5105736,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.769559,
+            "ScriptDuration": 0.092651,
+            "Nodes": 517,
+            "browserTreeRssBytes": 1418657792,
+            "renderersRssBytes": 880246784,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112873500,
+            "JSHeapUsedSize": 5106768,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.781879,
+            "ScriptDuration": 0.094447,
+            "Nodes": 518,
+            "browserTreeRssBytes": 1418674176,
+            "renderersRssBytes": 880263168,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112874501,
+            "JSHeapUsedSize": 5107692,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.79396,
+            "ScriptDuration": 0.097833,
+            "Nodes": 519,
+            "browserTreeRssBytes": 1418690560,
+            "renderersRssBytes": 880279552,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112875502,
+            "JSHeapUsedSize": 5108568,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.804415,
+            "ScriptDuration": 0.099989,
+            "Nodes": 520,
+            "browserTreeRssBytes": 1418723328,
+            "renderersRssBytes": 880312320,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112876502,
+            "JSHeapUsedSize": 5109384,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.813081,
+            "ScriptDuration": 0.101475,
+            "Nodes": 521,
+            "browserTreeRssBytes": 1418772480,
+            "renderersRssBytes": 880361472,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112877503,
+            "JSHeapUsedSize": 5110332,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.821623,
+            "ScriptDuration": 0.103163,
+            "Nodes": 522,
+            "browserTreeRssBytes": 1418870784,
+            "renderersRssBytes": 880361472,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112878505,
+            "JSHeapUsedSize": 5111340,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.828875,
+            "ScriptDuration": 0.105242,
+            "Nodes": 523,
+            "browserTreeRssBytes": 1417854976,
+            "renderersRssBytes": 879722496,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112879505,
+            "JSHeapUsedSize": 5112396,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.836899,
+            "ScriptDuration": 0.106627,
+            "Nodes": 524,
+            "browserTreeRssBytes": 1417854976,
+            "renderersRssBytes": 879722496,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112880506,
+            "JSHeapUsedSize": 5113440,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.851533,
+            "ScriptDuration": 0.109621,
+            "Nodes": 525,
+            "browserTreeRssBytes": 1417871360,
+            "renderersRssBytes": 879738880,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112881507,
+            "JSHeapUsedSize": 5114484,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.861872,
+            "ScriptDuration": 0.111453,
+            "Nodes": 526,
+            "browserTreeRssBytes": 1417920512,
+            "renderersRssBytes": 879788032,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112882508,
+            "JSHeapUsedSize": 5115444,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.874852,
+            "ScriptDuration": 0.116164,
+            "Nodes": 527,
+            "browserTreeRssBytes": 1417953280,
+            "renderersRssBytes": 879820800,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112883509,
+            "JSHeapUsedSize": 5116308,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.886792,
+            "ScriptDuration": 0.118783,
+            "Nodes": 528,
+            "browserTreeRssBytes": 1417953280,
+            "renderersRssBytes": 879837184,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112884511,
+            "JSHeapUsedSize": 5117160,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.895608,
+            "ScriptDuration": 0.120492,
+            "Nodes": 529,
+            "browserTreeRssBytes": 1417986048,
+            "renderersRssBytes": 879869952,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112885511,
+            "JSHeapUsedSize": 5118084,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.902747,
+            "ScriptDuration": 0.121956,
+            "Nodes": 530,
+            "browserTreeRssBytes": 1418018816,
+            "renderersRssBytes": 879902720,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112886512,
+            "JSHeapUsedSize": 5119080,
+            "JSHeapTotalSize": 5554176,
+            "TaskDuration": 0.923332,
+            "ScriptDuration": 0.123592,
+            "Nodes": 531,
+            "browserTreeRssBytes": 1419116544,
+            "renderersRssBytes": 880082944,
+            "rendererCount": 9,
+            "processCount": 16
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112887513,
+            "JSHeapUsedSize": 5120124,
+            "JSHeapTotalSize": 5816320,
+            "TaskDuration": 0.933173,
+            "ScriptDuration": 0.125522,
+            "Nodes": 532,
+            "browserTreeRssBytes": 1390149632,
+            "renderersRssBytes": 880148480,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112888515,
+            "JSHeapUsedSize": 5121168,
+            "JSHeapTotalSize": 5816320,
+            "TaskDuration": 0.946688,
+            "ScriptDuration": 0.12771,
+            "Nodes": 533,
+            "browserTreeRssBytes": 1392377856,
+            "renderersRssBytes": 882147328,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112889515,
+            "JSHeapUsedSize": 5122212,
+            "JSHeapTotalSize": 5816320,
+            "TaskDuration": 0.958236,
+            "ScriptDuration": 0.129586,
+            "Nodes": 534,
+            "browserTreeRssBytes": 1393688576,
+            "renderersRssBytes": 883425280,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "end",
+            "unixMs": 1796112890321,
+            "JSHeapUsedSize": 5213500,
+            "JSHeapTotalSize": 6078464,
+            "TaskDuration": 0.972564,
+            "ScriptDuration": 0.131852,
+            "Nodes": 536,
+            "browserTreeRssBytes": 1394262016,
+            "renderersRssBytes": 883638272,
+            "rendererCount": 9,
+            "processCount": 15
+          }
+        ],
+        "errors": [],
+        "baseline": {
+          "label": "baseline",
+          "unixMs": 1796112826450,
+          "JSHeapUsedSize": 2661316,
+          "JSHeapTotalSize": 4014080,
+          "TaskDuration": 0.078596,
+          "ScriptDuration": 0.001463,
+          "Nodes": 549,
+          "browserTreeRssBytes": 1225408512,
+          "renderersRssBytes": 796639232,
+          "rendererCount": 9,
+          "processCount": 13
+        },
+        "peakPageJsHeapUsedBytes": 7485808,
+        "peakBrowserTreeRssBytes": 1450852352,
+        "peakRenderersRssBytes": 894926848
+      },
+      "uiStatus": "Loading the speech engine… 63s",
+      "browserTimeOriginUnixMs": 1796112826233.7,
+      "timeline": [
+        {
+          "event": "click",
+          "atMs": 395.7000000476837
+        },
+        {
+          "event": "status",
+          "atMs": 396.10000002384186,
+          "text": "Reading the audio track…"
+        },
+        {
+          "event": "workerLoad",
+          "atMs": 583.8999999761581,
+          "model": "Xenova/whisper-tiny"
+        },
+        {
+          "event": "status",
+          "atMs": 584,
+          "text": "Loading the speech engine…"
+        },
+        {
+          "event": "status",
+          "atMs": 1586.8999999761581,
+          "text": "Loading the speech engine… 1s"
+        },
+        {
+          "event": "status",
+          "atMs": 2585.5,
+          "text": "Loading the speech engine… 2s"
+        },
+        {
+          "event": "status",
+          "atMs": 3586.3000000715256,
+          "text": "Loading the speech engine… 3s"
+        },
+        {
+          "event": "status",
+          "atMs": 4585.800000071526,
+          "text": "Loading the speech engine… 4s"
+        },
+        {
+          "event": "status",
+          "atMs": 5584.100000023842,
+          "text": "Loading the speech engine… 5s"
+        },
+        {
+          "event": "status",
+          "atMs": 6585.899999976158,
+          "text": "Loading the speech engine… 6s"
+        },
+        {
+          "event": "status",
+          "atMs": 7586.100000023842,
+          "text": "Loading the speech engine… 7s"
+        },
+        {
+          "event": "status",
+          "atMs": 8583.800000071526,
+          "text": "Loading the speech engine… 8s"
+        },
+        {
+          "event": "status",
+          "atMs": 9586.600000023842,
+          "text": "Loading the speech engine… 9s"
+        },
+        {
+          "event": "status",
+          "atMs": 10583.899999976158,
+          "text": "Loading the speech engine… 10s"
+        },
+        {
+          "event": "status",
+          "atMs": 11586.700000047684,
+          "text": "Loading the speech engine… 11s"
+        },
+        {
+          "event": "status",
+          "atMs": 12586,
+          "text": "Loading the speech engine… 12s"
+        },
+        {
+          "event": "status",
+          "atMs": 13586.700000047684,
+          "text": "Loading the speech engine… 13s"
+        },
+        {
+          "event": "status",
+          "atMs": 14586.300000071526,
+          "text": "Loading the speech engine… 14s"
+        },
+        {
+          "event": "status",
+          "atMs": 15586.399999976158,
+          "text": "Loading the speech engine… 15s"
+        },
+        {
+          "event": "status",
+          "atMs": 16586.300000071526,
+          "text": "Loading the speech engine… 16s"
+        },
+        {
+          "event": "status",
+          "atMs": 17586.200000047684,
+          "text": "Loading the speech engine… 17s"
+        },
+        {
+          "event": "status",
+          "atMs": 18586.399999976158,
+          "text": "Loading the speech engine… 18s"
+        },
+        {
+          "event": "status",
+          "atMs": 19585.600000023842,
+          "text": "Loading the speech engine… 19s"
+        },
+        {
+          "event": "status",
+          "atMs": 20586.5,
+          "text": "Loading the speech engine… 20s"
+        },
+        {
+          "event": "status",
+          "atMs": 21584.800000071526,
+          "text": "Loading the speech engine… 21s"
+        },
+        {
+          "event": "status",
+          "atMs": 22585.899999976158,
+          "text": "Loading the speech engine… 22s"
+        },
+        {
+          "event": "status",
+          "atMs": 23585.899999976158,
+          "text": "Loading the speech engine… 23s"
+        },
+        {
+          "event": "status",
+          "atMs": 24585.800000071526,
+          "text": "Loading the speech engine… 24s"
+        },
+        {
+          "event": "status",
+          "atMs": 25586.200000047684,
+          "text": "Loading the speech engine… 25s"
+        },
+        {
+          "event": "status",
+          "atMs": 26587.399999976158,
+          "text": "Loading the speech engine… 26s"
+        },
+        {
+          "event": "status",
+          "atMs": 27586.100000023842,
+          "text": "Loading the speech engine… 27s"
+        },
+        {
+          "event": "status",
+          "atMs": 28586.600000023842,
+          "text": "Loading the speech engine… 28s"
+        },
+        {
+          "event": "status",
+          "atMs": 29586.399999976158,
+          "text": "Loading the speech engine… 29s"
+        },
+        {
+          "event": "status",
+          "atMs": 30587.200000047684,
+          "text": "Loading the speech engine… 30s"
+        },
+        {
+          "event": "status",
+          "atMs": 31585.600000023842,
+          "text": "Loading the speech engine… 31s"
+        },
+        {
+          "event": "status",
+          "atMs": 32585.800000071526,
+          "text": "Loading the speech engine… 32s"
+        },
+        {
+          "event": "status",
+          "atMs": 33584.800000071526,
+          "text": "Loading the speech engine… 33s"
+        },
+        {
+          "event": "workerError",
+          "atMs": 34054.5,
+          "message": "Failed to fetch"
+        },
+        {
+          "event": "status",
+          "atMs": 34586.60000002384,
+          "text": "Loading the speech engine… 34s"
+        },
+        {
+          "event": "status",
+          "atMs": 35586.5,
+          "text": "Loading the speech engine… 35s"
+        },
+        {
+          "event": "status",
+          "atMs": 36585.700000047684,
+          "text": "Loading the speech engine… 36s"
+        },
+        {
+          "event": "status",
+          "atMs": 37586.700000047684,
+          "text": "Loading the speech engine… 37s"
+        },
+        {
+          "event": "status",
+          "atMs": 38588.10000002384,
+          "text": "Loading the speech engine… 38s"
+        },
+        {
+          "event": "status",
+          "atMs": 39585,
+          "text": "Loading the speech engine… 39s"
+        },
+        {
+          "event": "status",
+          "atMs": 40586.700000047684,
+          "text": "Loading the speech engine… 40s"
+        },
+        {
+          "event": "status",
+          "atMs": 41586,
+          "text": "Loading the speech engine… 41s"
+        },
+        {
+          "event": "status",
+          "atMs": 42586.5,
+          "text": "Loading the speech engine… 42s"
+        },
+        {
+          "event": "status",
+          "atMs": 43587.10000002384,
+          "text": "Loading the speech engine… 43s"
+        },
+        {
+          "event": "status",
+          "atMs": 44585.800000071526,
+          "text": "Loading the speech engine… 44s"
+        },
+        {
+          "event": "status",
+          "atMs": 45584.700000047684,
+          "text": "Loading the speech engine… 45s"
+        },
+        {
+          "event": "status",
+          "atMs": 46586.5,
+          "text": "Loading the speech engine… 46s"
+        },
+        {
+          "event": "status",
+          "atMs": 47586.89999997616,
+          "text": "Loading the speech engine… 47s"
+        },
+        {
+          "event": "status",
+          "atMs": 48586.5,
+          "text": "Loading the speech engine… 48s"
+        },
+        {
+          "event": "status",
+          "atMs": 49586.700000047684,
+          "text": "Loading the speech engine… 49s"
+        },
+        {
+          "event": "status",
+          "atMs": 50586.60000002384,
+          "text": "Loading the speech engine… 50s"
+        },
+        {
+          "event": "status",
+          "atMs": 51587.60000002384,
+          "text": "Loading the speech engine… 51s"
+        },
+        {
+          "event": "status",
+          "atMs": 52586.5,
+          "text": "Loading the speech engine… 52s"
+        },
+        {
+          "event": "status",
+          "atMs": 53588.60000002384,
+          "text": "Loading the speech engine… 53s"
+        },
+        {
+          "event": "status",
+          "atMs": 54586.60000002384,
+          "text": "Loading the speech engine… 54s"
+        },
+        {
+          "event": "status",
+          "atMs": 55588.60000002384,
+          "text": "Loading the speech engine… 55s"
+        },
+        {
+          "event": "status",
+          "atMs": 56589.5,
+          "text": "Loading the speech engine… 56s"
+        },
+        {
+          "event": "status",
+          "atMs": 57585.300000071526,
+          "text": "Loading the speech engine… 57s"
+        },
+        {
+          "event": "status",
+          "atMs": 58585.5,
+          "text": "Loading the speech engine… 58s"
+        },
+        {
+          "event": "status",
+          "atMs": 59585.800000071526,
+          "text": "Loading the speech engine… 59s"
+        },
+        {
+          "event": "status",
+          "atMs": 60586.5,
+          "text": "Loading the speech engine… 60s"
+        },
+        {
+          "event": "status",
+          "atMs": 61587.89999997616,
+          "text": "Loading the speech engine… 61s"
+        },
+        {
+          "event": "status",
+          "atMs": 62586.5,
+          "text": "Loading the speech engine… 62s"
+        },
+        {
+          "event": "status",
+          "atMs": 63586.39999997616,
+          "text": "Loading the speech engine… 63s"
+        },
+        {
+          "event": "error",
+          "atMs": 64084.800000071526,
+          "text": "Failed to fetch"
+        }
+      ],
+      "browserWarnings": [
+        {
+          "phase": "tiny-cold-15s",
+          "type": "error",
+          "text": "Failed to load resource: net::ERR_TIMED_OUT"
+        }
+      ],
+      "error": "Failed to fetch",
+      "execution": {
+        "requestedDevice": "wasm",
+        "dtype": "q8",
+        "modelIdFromWorkerLoad": "Xenova/whisper-tiny",
+        "modelIdFromUI": "Xenova/whisper-tiny",
+        "location": null,
+        "workerLoads": 1,
+        "workerErrors": 1,
+        "workerChunks": 0,
+        "workerResults": 0
+      },
+      "timing": {
+        "workerModelInitMs": null,
+        "enginePhaseMsFromUI": null,
+        "workerFirstDispatchToLastResultMs": null,
+        "transcribeMs": null,
+        "transcribeRtf": null,
+        "endToEndMs": null
+      },
+      "loopbackDuringAudit": [],
+      "network": {
+        "phase": "tiny-cold-15s",
+        "httpRequests": 4,
+        "externalHttpRequests": 4,
+        "hosts": [
+          "cdn.jsdelivr.net",
+          "huggingface.co"
+        ],
+        "externalHttpRequestBodyBytesKnown": 0,
+        "externalUnknownRequestBodyCount": 0,
+        "externalHttpNonReadRequests": 0,
+        "externalWebSocketCount": 0,
+        "webSocketFrameBytes": 0,
+        "externalUploadOrUnclassifiedCandidates": [],
+        "externalHttpEncodedTransferBytes": 141837,
+        "externalHttpUnknownTransferCount": 2,
+        "externalHttpFailed": 2,
+        "modelWeightDecodedDownloadBytes": 0,
+        "modelWeights": [],
+        "zeroUploadEvidenceComplete": false,
+        "audioPayloadUploadBytes": null,
+        "externalTranscriptionApiCallsObserved": null
+      }
+    },
+    {
+      "id": "tiny-cached-reload-15s",
+      "modelId": "Xenova/whisper-tiny",
+      "cacheState": "cached-reload",
+      "offline": false,
+      "status": "error",
+      "durationSec": 15,
+      "timeoutMs": 180000,
+      "fixtureFile": "speech-15s.wav",
+      "fixtureSha256": "5cd4567b2a95f018e308ec02b31cc7a304258730621c37cfdfe60e17e660987e",
+      "fixtureBytes": 480044,
+      "auditStartUnixMs": 1796112890554,
+      "auditEndUnixMs": 1796112950802,
+      "memory": {
+        "intervalMs": 1000,
+        "samples": [
+          {
+            "label": "baseline",
+            "unixMs": 1796112890460,
+            "JSHeapUsedSize": 6684008,
+            "JSHeapTotalSize": 8781824,
+            "TaskDuration": 0.022651,
+            "ScriptDuration": 0.00087,
+            "Nodes": 1042,
+            "browserTreeRssBytes": 1368129536,
+            "renderersRssBytes": 855769088,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112891461,
+            "JSHeapUsedSize": 5254752,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.113232,
+            "ScriptDuration": 0.004688,
+            "Nodes": 502,
+            "browserTreeRssBytes": 1418936320,
+            "renderersRssBytes": 906313728,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112892461,
+            "JSHeapUsedSize": 5255776,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.12458,
+            "ScriptDuration": 0.007022,
+            "Nodes": 503,
+            "browserTreeRssBytes": 1419051008,
+            "renderersRssBytes": 906559488,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112893463,
+            "JSHeapUsedSize": 5256712,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.135678,
+            "ScriptDuration": 0.00965,
+            "Nodes": 504,
+            "browserTreeRssBytes": 1419051008,
+            "renderersRssBytes": 906592256,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112894464,
+            "JSHeapUsedSize": 5257732,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.154396,
+            "ScriptDuration": 0.014404,
+            "Nodes": 505,
+            "browserTreeRssBytes": 1419051008,
+            "renderersRssBytes": 906592256,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112895464,
+            "JSHeapUsedSize": 5258776,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.166445,
+            "ScriptDuration": 0.016529,
+            "Nodes": 506,
+            "browserTreeRssBytes": 1419067392,
+            "renderersRssBytes": 906608640,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112896465,
+            "JSHeapUsedSize": 5259820,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.178213,
+            "ScriptDuration": 0.018749,
+            "Nodes": 507,
+            "browserTreeRssBytes": 1418936320,
+            "renderersRssBytes": 906559488,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112897467,
+            "JSHeapUsedSize": 5260852,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.18715,
+            "ScriptDuration": 0.020463,
+            "Nodes": 508,
+            "browserTreeRssBytes": 1418919936,
+            "renderersRssBytes": 906559488,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112898467,
+            "JSHeapUsedSize": 5261836,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.199801,
+            "ScriptDuration": 0.023348,
+            "Nodes": 509,
+            "browserTreeRssBytes": 1418952704,
+            "renderersRssBytes": 906592256,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112899468,
+            "JSHeapUsedSize": 5271624,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.211287,
+            "ScriptDuration": 0.025426,
+            "Nodes": 510,
+            "browserTreeRssBytes": 1418969088,
+            "renderersRssBytes": 906608640,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112900470,
+            "JSHeapUsedSize": 5272464,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.222523,
+            "ScriptDuration": 0.027218,
+            "Nodes": 511,
+            "browserTreeRssBytes": 1419034624,
+            "renderersRssBytes": 906674176,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112901470,
+            "JSHeapUsedSize": 5273412,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.232431,
+            "ScriptDuration": 0.029083,
+            "Nodes": 512,
+            "browserTreeRssBytes": 1419132928,
+            "renderersRssBytes": 906772480,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112902471,
+            "JSHeapUsedSize": 5274444,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.243719,
+            "ScriptDuration": 0.030717,
+            "Nodes": 513,
+            "browserTreeRssBytes": 1419132928,
+            "renderersRssBytes": 906772480,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112903472,
+            "JSHeapUsedSize": 5275488,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.250536,
+            "ScriptDuration": 0.031974,
+            "Nodes": 514,
+            "browserTreeRssBytes": 1419165696,
+            "renderersRssBytes": 906805248,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112904474,
+            "JSHeapUsedSize": 5276532,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.254699,
+            "ScriptDuration": 0.032778,
+            "Nodes": 515,
+            "browserTreeRssBytes": 1419165696,
+            "renderersRssBytes": 906805248,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112905475,
+            "JSHeapUsedSize": 5277756,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.259385,
+            "ScriptDuration": 0.033703,
+            "Nodes": 516,
+            "browserTreeRssBytes": 1419165696,
+            "renderersRssBytes": 906805248,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112906475,
+            "JSHeapUsedSize": 5278764,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.264489,
+            "ScriptDuration": 0.034663,
+            "Nodes": 517,
+            "browserTreeRssBytes": 1418838016,
+            "renderersRssBytes": 906526720,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112907476,
+            "JSHeapUsedSize": 5279664,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.270693,
+            "ScriptDuration": 0.035914,
+            "Nodes": 518,
+            "browserTreeRssBytes": 1418919936,
+            "renderersRssBytes": 906526720,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112908478,
+            "JSHeapUsedSize": 5280504,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.278198,
+            "ScriptDuration": 0.037468,
+            "Nodes": 519,
+            "browserTreeRssBytes": 1418919936,
+            "renderersRssBytes": 906526720,
+            "rendererCount": 9,
+            "processCount": 15
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112909479,
+            "JSHeapUsedSize": 5281404,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.283019,
+            "ScriptDuration": 0.038488,
+            "Nodes": 520,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112910480,
+            "JSHeapUsedSize": 5282436,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.287538,
+            "ScriptDuration": 0.03936,
+            "Nodes": 521,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112911480,
+            "JSHeapUsedSize": 5283480,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.29324,
+            "ScriptDuration": 0.040514,
+            "Nodes": 522,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112912482,
+            "JSHeapUsedSize": 5284524,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.299396,
+            "ScriptDuration": 0.041808,
+            "Nodes": 523,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112913483,
+            "JSHeapUsedSize": 5285568,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.30436,
+            "ScriptDuration": 0.042829,
+            "Nodes": 524,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112914484,
+            "JSHeapUsedSize": 5286588,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.309227,
+            "ScriptDuration": 0.043762,
+            "Nodes": 525,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112915484,
+            "JSHeapUsedSize": 5287560,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.31492,
+            "ScriptDuration": 0.044886,
+            "Nodes": 526,
+            "browserTreeRssBytes": 1419935744,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112916484,
+            "JSHeapUsedSize": 5288424,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.319233,
+            "ScriptDuration": 0.045716,
+            "Nodes": 527,
+            "browserTreeRssBytes": 1419984896,
+            "renderersRssBytes": 907542528,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112917486,
+            "JSHeapUsedSize": 5289324,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.323361,
+            "ScriptDuration": 0.046517,
+            "Nodes": 528,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 907558912,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112918487,
+            "JSHeapUsedSize": 5290296,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.328562,
+            "ScriptDuration": 0.047448,
+            "Nodes": 529,
+            "browserTreeRssBytes": 1419902976,
+            "renderersRssBytes": 907558912,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112919488,
+            "JSHeapUsedSize": 5291328,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.332773,
+            "ScriptDuration": 0.048261,
+            "Nodes": 530,
+            "browserTreeRssBytes": 1419952128,
+            "renderersRssBytes": 907608064,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112920489,
+            "JSHeapUsedSize": 5292372,
+            "JSHeapTotalSize": 13320192,
+            "TaskDuration": 0.33606,
+            "ScriptDuration": 0.048853,
+            "Nodes": 531,
+            "browserTreeRssBytes": 1420001280,
+            "renderersRssBytes": 907657216,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112921489,
+            "JSHeapUsedSize": 5872496,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.355433,
+            "ScriptDuration": 0.052937,
+            "Nodes": 502,
+            "browserTreeRssBytes": 1410023424,
+            "renderersRssBytes": 897646592,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112922491,
+            "JSHeapUsedSize": 5873580,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.361048,
+            "ScriptDuration": 0.053856,
+            "Nodes": 503,
+            "browserTreeRssBytes": 1410088960,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112923492,
+            "JSHeapUsedSize": 5874540,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.365354,
+            "ScriptDuration": 0.054694,
+            "Nodes": 504,
+            "browserTreeRssBytes": 1410088960,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112924493,
+            "JSHeapUsedSize": 5875416,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.369476,
+            "ScriptDuration": 0.055546,
+            "Nodes": 505,
+            "browserTreeRssBytes": 1410088960,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112925494,
+            "JSHeapUsedSize": 5876244,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.374022,
+            "ScriptDuration": 0.056463,
+            "Nodes": 506,
+            "browserTreeRssBytes": 1410088960,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112926495,
+            "JSHeapUsedSize": 5877156,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.380502,
+            "ScriptDuration": 0.057611,
+            "Nodes": 507,
+            "browserTreeRssBytes": 1410088960,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112927496,
+            "JSHeapUsedSize": 5878164,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.385974,
+            "ScriptDuration": 0.058688,
+            "Nodes": 508,
+            "browserTreeRssBytes": 1410154496,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112928497,
+            "JSHeapUsedSize": 5879208,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.390714,
+            "ScriptDuration": 0.059658,
+            "Nodes": 509,
+            "browserTreeRssBytes": 1410154496,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112929498,
+            "JSHeapUsedSize": 5880252,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.393821,
+            "ScriptDuration": 0.06024,
+            "Nodes": 510,
+            "browserTreeRssBytes": 1410154496,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112930499,
+            "JSHeapUsedSize": 5881632,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.398516,
+            "ScriptDuration": 0.061128,
+            "Nodes": 511,
+            "browserTreeRssBytes": 1410154496,
+            "renderersRssBytes": 897712128,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112931500,
+            "JSHeapUsedSize": 5882640,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.404909,
+            "ScriptDuration": 0.062413,
+            "Nodes": 512,
+            "browserTreeRssBytes": 1411170304,
+            "renderersRssBytes": 898727936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112932501,
+            "JSHeapUsedSize": 5883564,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.409134,
+            "ScriptDuration": 0.063253,
+            "Nodes": 513,
+            "browserTreeRssBytes": 1411153920,
+            "renderersRssBytes": 898727936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112933502,
+            "JSHeapUsedSize": 5884392,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.414532,
+            "ScriptDuration": 0.064334,
+            "Nodes": 514,
+            "browserTreeRssBytes": 1410875392,
+            "renderersRssBytes": 898629632,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112934503,
+            "JSHeapUsedSize": 5885292,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.419492,
+            "ScriptDuration": 0.065308,
+            "Nodes": 515,
+            "browserTreeRssBytes": 1410875392,
+            "renderersRssBytes": 898629632,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112935504,
+            "JSHeapUsedSize": 5886276,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.424878,
+            "ScriptDuration": 0.066373,
+            "Nodes": 516,
+            "browserTreeRssBytes": 1410875392,
+            "renderersRssBytes": 898629632,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112936505,
+            "JSHeapUsedSize": 5887320,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.430962,
+            "ScriptDuration": 0.067621,
+            "Nodes": 517,
+            "browserTreeRssBytes": 1410875392,
+            "renderersRssBytes": 898629632,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112937506,
+            "JSHeapUsedSize": 5888364,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.437828,
+            "ScriptDuration": 0.068934,
+            "Nodes": 518,
+            "browserTreeRssBytes": 1409024000,
+            "renderersRssBytes": 896761856,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112938507,
+            "JSHeapUsedSize": 5889408,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.444582,
+            "ScriptDuration": 0.070346,
+            "Nodes": 519,
+            "browserTreeRssBytes": 1409024000,
+            "renderersRssBytes": 896679936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112939507,
+            "JSHeapUsedSize": 5890368,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.449185,
+            "ScriptDuration": 0.071281,
+            "Nodes": 520,
+            "browserTreeRssBytes": 1409024000,
+            "renderersRssBytes": 896679936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112940509,
+            "JSHeapUsedSize": 5891268,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.45427,
+            "ScriptDuration": 0.072313,
+            "Nodes": 521,
+            "browserTreeRssBytes": 1409024000,
+            "renderersRssBytes": 896679936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112941510,
+            "JSHeapUsedSize": 5892096,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.458079,
+            "ScriptDuration": 0.073041,
+            "Nodes": 522,
+            "browserTreeRssBytes": 1409040384,
+            "renderersRssBytes": 896679936,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112942511,
+            "JSHeapUsedSize": 5892972,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.461159,
+            "ScriptDuration": 0.073553,
+            "Nodes": 523,
+            "browserTreeRssBytes": 1409073152,
+            "renderersRssBytes": 896712704,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112943512,
+            "JSHeapUsedSize": 5893956,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.466099,
+            "ScriptDuration": 0.074477,
+            "Nodes": 524,
+            "browserTreeRssBytes": 1409040384,
+            "renderersRssBytes": 896729088,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112944513,
+            "JSHeapUsedSize": 5894988,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.469328,
+            "ScriptDuration": 0.075097,
+            "Nodes": 525,
+            "browserTreeRssBytes": 1409056768,
+            "renderersRssBytes": 896745472,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112945514,
+            "JSHeapUsedSize": 5896020,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.472515,
+            "ScriptDuration": 0.075694,
+            "Nodes": 526,
+            "browserTreeRssBytes": 1409073152,
+            "renderersRssBytes": 896761856,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112946515,
+            "JSHeapUsedSize": 5897052,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.477899,
+            "ScriptDuration": 0.076686,
+            "Nodes": 527,
+            "browserTreeRssBytes": 1411055616,
+            "renderersRssBytes": 896778240,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112947516,
+            "JSHeapUsedSize": 5898084,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.482116,
+            "ScriptDuration": 0.077578,
+            "Nodes": 528,
+            "browserTreeRssBytes": 1411170304,
+            "renderersRssBytes": 896892928,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112948517,
+            "JSHeapUsedSize": 5899080,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.487056,
+            "ScriptDuration": 0.078506,
+            "Nodes": 529,
+            "browserTreeRssBytes": 1411186688,
+            "renderersRssBytes": 896892928,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112949517,
+            "JSHeapUsedSize": 5899956,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.491405,
+            "ScriptDuration": 0.079373,
+            "Nodes": 530,
+            "browserTreeRssBytes": 1411186688,
+            "renderersRssBytes": 896892928,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "periodic",
+            "unixMs": 1796112950518,
+            "JSHeapUsedSize": 5900772,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.495209,
+            "ScriptDuration": 0.080045,
+            "Nodes": 531,
+            "browserTreeRssBytes": 1411252224,
+            "renderersRssBytes": 896909312,
+            "rendererCount": 9,
+            "processCount": 14
+          },
+          {
+            "label": "end",
+            "unixMs": 1796112950802,
+            "JSHeapUsedSize": 5903340,
+            "JSHeapTotalSize": 7553024,
+            "TaskDuration": 0.497291,
+            "ScriptDuration": 0.080281,
+            "Nodes": 533,
+            "browserTreeRssBytes": 1411661824,
+            "renderersRssBytes": 897007616,
+            "rendererCount": 9,
+            "processCount": 14
+          }
+        ],
+        "errors": [],
+        "baseline": {
+          "label": "baseline",
+          "unixMs": 1796112890460,
+          "JSHeapUsedSize": 6684008,
+          "JSHeapTotalSize": 8781824,
+          "TaskDuration": 0.022651,
+          "ScriptDuration": 0.00087,
+          "Nodes": 1042,
+          "browserTreeRssBytes": 1368129536,
+          "renderersRssBytes": 855769088,
+          "rendererCount": 9,
+          "processCount": 15
+        },
+        "peakPageJsHeapUsedBytes": 6684008,
+        "peakBrowserTreeRssBytes": 1420001280,
+        "peakRenderersRssBytes": 907657216
+      },
+      "uiStatus": "Loading the speech engine… 60s",
+      "browserTimeOriginUnixMs": 1796112890407.7,
+      "timeline": [
+        {
+          "event": "click",
+          "atMs": 252.89999997615814
+        },
+        {
+          "event": "status",
+          "atMs": 253.10000002384186,
+          "text": "Reading the audio track…"
+        },
+        {
+          "event": "workerLoad",
+          "atMs": 286.1999999284744,
+          "model": "Xenova/whisper-tiny"
+        },
+        {
+          "event": "status",
+          "atMs": 286.1999999284744,
+          "text": "Loading the speech engine…"
+        },
+        {
+          "event": "status",
+          "atMs": 1288,
+          "text": "Loading the speech engine… 1s"
+        },
+        {
+          "event": "status",
+          "atMs": 2287,
+          "text": "Loading the speech engine… 2s"
+        },
+        {
+          "event": "status",
+          "atMs": 3288,
+          "text": "Loading the speech engine… 3s"
+        },
+        {
+          "event": "status",
+          "atMs": 4288.100000023842,
+          "text": "Loading the speech engine… 4s"
+        },
+        {
+          "event": "status",
+          "atMs": 5287.299999952316,
+          "text": "Loading the speech engine… 5s"
+        },
+        {
+          "event": "status",
+          "atMs": 6287.399999976158,
+          "text": "Loading the speech engine… 6s"
+        },
+        {
+          "event": "status",
+          "atMs": 7286.600000023842,
+          "text": "Loading the speech engine… 7s"
+        },
+        {
+          "event": "status",
+          "atMs": 8287.100000023842,
+          "text": "Loading the speech engine… 8s"
+        },
+        {
+          "event": "status",
+          "atMs": 9288.100000023842,
+          "text": "Loading the speech engine… 9s"
+        },
+        {
+          "event": "status",
+          "atMs": 10287.5,
+          "text": "Loading the speech engine… 10s"
+        },
+        {
+          "event": "status",
+          "atMs": 11288.799999952316,
+          "text": "Loading the speech engine… 11s"
+        },
+        {
+          "event": "status",
+          "atMs": 12287.600000023842,
+          "text": "Loading the speech engine… 12s"
+        },
+        {
+          "event": "status",
+          "atMs": 13286.899999976158,
+          "text": "Loading the speech engine… 13s"
+        },
+        {
+          "event": "status",
+          "atMs": 14287.799999952316,
+          "text": "Loading the speech engine… 14s"
+        },
+        {
+          "event": "status",
+          "atMs": 15287.199999928474,
+          "text": "Loading the speech engine… 15s"
+        },
+        {
+          "event": "status",
+          "atMs": 16288.100000023842,
+          "text": "Loading the speech engine… 16s"
+        },
+        {
+          "event": "status",
+          "atMs": 17288.100000023842,
+          "text": "Loading the speech engine… 17s"
+        },
+        {
+          "event": "status",
+          "atMs": 18286.600000023842,
+          "text": "Loading the speech engine… 18s"
+        },
+        {
+          "event": "status",
+          "atMs": 19288.399999976158,
+          "text": "Loading the speech engine… 19s"
+        },
+        {
+          "event": "status",
+          "atMs": 20288.299999952316,
+          "text": "Loading the speech engine… 20s"
+        },
+        {
+          "event": "status",
+          "atMs": 21287.399999976158,
+          "text": "Loading the speech engine… 21s"
+        },
+        {
+          "event": "status",
+          "atMs": 22288.399999976158,
+          "text": "Loading the speech engine… 22s"
+        },
+        {
+          "event": "status",
+          "atMs": 23288.199999928474,
+          "text": "Loading the speech engine… 23s"
+        },
+        {
+          "event": "status",
+          "atMs": 24288.5,
+          "text": "Loading the speech engine… 24s"
+        },
+        {
+          "event": "status",
+          "atMs": 25288.600000023842,
+          "text": "Loading the speech engine… 25s"
+        },
+        {
+          "event": "status",
+          "atMs": 26288.5,
+          "text": "Loading the speech engine… 26s"
+        },
+        {
+          "event": "status",
+          "atMs": 27288.600000023842,
+          "text": "Loading the speech engine… 27s"
+        },
+        {
+          "event": "status",
+          "atMs": 28287.5,
+          "text": "Loading the speech engine… 28s"
+        },
+        {
+          "event": "status",
+          "atMs": 29287.399999976158,
+          "text": "Loading the speech engine… 29s"
+        },
+        {
+          "event": "status",
+          "atMs": 30287.5,
+          "text": "Loading the speech engine… 30s"
+        },
+        {
+          "event": "workerError",
+          "atMs": 30373,
+          "message": "Failed to fetch"
+        },
+        {
+          "event": "status",
+          "atMs": 31287.799999952316,
+          "text": "Loading the speech engine… 31s"
+        },
+        {
+          "event": "status",
+          "atMs": 32287.600000023842,
+          "text": "Loading the speech engine… 32s"
+        },
+        {
+          "event": "status",
+          "atMs": 33288.299999952316,
+          "text": "Loading the speech engine… 33s"
+        },
+        {
+          "event": "status",
+          "atMs": 34287.89999997616,
+          "text": "Loading the speech engine… 34s"
+        },
+        {
+          "event": "status",
+          "atMs": 35288,
+          "text": "Loading the speech engine… 35s"
+        },
+        {
+          "event": "status",
+          "atMs": 36288,
+          "text": "Loading the speech engine… 36s"
+        },
+        {
+          "event": "status",
+          "atMs": 37287.299999952316,
+          "text": "Loading the speech engine… 37s"
+        },
+        {
+          "event": "status",
+          "atMs": 38287.39999997616,
+          "text": "Loading the speech engine… 38s"
+        },
+        {
+          "event": "status",
+          "atMs": 39287.5,
+          "text": "Loading the speech engine… 39s"
+        },
+        {
+          "event": "status",
+          "atMs": 40287,
+          "text": "Loading the speech engine… 40s"
+        },
+        {
+          "event": "status",
+          "atMs": 41287.60000002384,
+          "text": "Loading the speech engine… 41s"
+        },
+        {
+          "event": "status",
+          "atMs": 42287.799999952316,
+          "text": "Loading the speech engine… 42s"
+        },
+        {
+          "event": "status",
+          "atMs": 43287.89999997616,
+          "text": "Loading the speech engine… 43s"
+        },
+        {
+          "event": "status",
+          "atMs": 44286.39999997616,
+          "text": "Loading the speech engine… 44s"
+        },
+        {
+          "event": "status",
+          "atMs": 45287.39999997616,
+          "text": "Loading the speech engine… 45s"
+        },
+        {
+          "event": "status",
+          "atMs": 46287.299999952316,
+          "text": "Loading the speech engine… 46s"
+        },
+        {
+          "event": "status",
+          "atMs": 47287.39999997616,
+          "text": "Loading the speech engine… 47s"
+        },
+        {
+          "event": "status",
+          "atMs": 48288,
+          "text": "Loading the speech engine… 48s"
+        },
+        {
+          "event": "status",
+          "atMs": 49287.39999997616,
+          "text": "Loading the speech engine… 49s"
+        },
+        {
+          "event": "status",
+          "atMs": 50288.5,
+          "text": "Loading the speech engine… 50s"
+        },
+        {
+          "event": "status",
+          "atMs": 51288.699999928474,
+          "text": "Loading the speech engine… 51s"
+        },
+        {
+          "event": "status",
+          "atMs": 52288.5,
+          "text": "Loading the speech engine… 52s"
+        },
+        {
+          "event": "status",
+          "atMs": 53288.5,
+          "text": "Loading the speech engine… 53s"
+        },
+        {
+          "event": "status",
+          "atMs": 54288,
+          "text": "Loading the speech engine… 54s"
+        },
+        {
+          "event": "status",
+          "atMs": 55288,
+          "text": "Loading the speech engine… 55s"
+        },
+        {
+          "event": "status",
+          "atMs": 56288.10000002384,
+          "text": "Loading the speech engine… 56s"
+        },
+        {
+          "event": "status",
+          "atMs": 57287.299999952316,
+          "text": "Loading the speech engine… 57s"
+        },
+        {
+          "event": "status",
+          "atMs": 58288.10000002384,
+          "text": "Loading the speech engine… 58s"
+        },
+        {
+          "event": "status",
+          "atMs": 59287.89999997616,
+          "text": "Loading the speech engine… 59s"
+        },
+        {
+          "event": "status",
+          "atMs": 60289,
+          "text": "Loading the speech engine… 60s"
+        },
+        {
+          "event": "error",
+          "atMs": 60390,
+          "text": "Failed to fetch"
+        }
+      ],
+      "browserWarnings": [
+        {
+          "phase": "tiny-cached-reload-15s",
+          "type": "error",
+          "text": "Failed to load resource: net::ERR_TIMED_OUT"
+        }
+      ],
+      "error": "Failed to fetch",
+      "execution": {
+        "requestedDevice": "wasm",
+        "dtype": "q8",
+        "modelIdFromWorkerLoad": "Xenova/whisper-tiny",
+        "modelIdFromUI": "Xenova/whisper-tiny",
+        "location": null,
+        "workerLoads": 1,
+        "workerErrors": 1,
+        "workerChunks": 0,
+        "workerResults": 0
+      },
+      "timing": {
+        "workerModelInitMs": null,
+        "enginePhaseMsFromUI": null,
+        "workerFirstDispatchToLastResultMs": null,
+        "transcribeMs": null,
+        "transcribeRtf": null,
+        "endToEndMs": null
+      },
+      "loopbackDuringAudit": [],
+      "network": {
+        "phase": "tiny-cached-reload-15s",
+        "httpRequests": 4,
+        "externalHttpRequests": 4,
+        "hosts": [
+          "cdn.jsdelivr.net",
+          "huggingface.co"
+        ],
+        "externalHttpRequestBodyBytesKnown": 0,
+        "externalUnknownRequestBodyCount": 0,
+        "externalHttpNonReadRequests": 0,
+        "externalWebSocketCount": 0,
+        "webSocketFrameBytes": 0,
+        "externalUploadOrUnclassifiedCandidates": [],
+        "externalHttpEncodedTransferBytes": 0,
+        "externalHttpUnknownTransferCount": 2,
+        "externalHttpFailed": 2,
+        "modelWeightDecodedDownloadBytes": 0,
+        "modelWeights": [],
+        "zeroUploadEvidenceComplete": false,
+        "audioPayloadUploadBytes": null,
+        "externalTranscriptionApiCallsObserved": null
+      }
+    }
+  ],
+  "cleanup": {
+    "activeChromePidsAfterCleanup": [],
+    "serverClosed": true
+  }
+}
